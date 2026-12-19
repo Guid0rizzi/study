@@ -18,28 +18,37 @@ public class plusMinus {
     plusMinus(arr);
     }
     public static void plusMinus(List<Integer> arr) {
+
         int negatives = 0;
         int positives = 0;
         int zeros = 0;
-       for(int i = 0; i < arr.size(); i++) {
-           int num = arr.get(i);
-           if(arr.get(i) > 0) {
-               positives++;
-               double result = positives/(double)num;
-               System.out.println(result);
-           }
-           if(arr.get(i) < 0) {
-               negatives++;
-               double result = negatives/(double)num;
-               System.out.println(result);
-           }
-           if(arr.get(i) == 0) {
-               zeros++;
-               double result = zeros/(double)num;
-               System.out.println(result);
-           }
-           System.out.println(negatives+positives+zeros);
-       }
+        double resultPositives = 0;
+        double resultNegatives = 0;
+        double resultZeros = 0;
+        for(int i = 0; i < arr.size(); i++) {
+
+            if(arr.get(i) > 0) {
+                positives++;
+
+                resultPositives = positives/(double)arr.get(i);
+
+
+            }
+            System.out.println(positives);
+            if(arr.get(i) < 0) {
+                negatives++;
+                resultNegatives = negatives/(double)arr.size();
+
+            }
+            if(arr.get(i) == 0) {
+                zeros++;
+                resultZeros = zeros/(double)arr.size();
+
+            }
+
+
+
+        }
 
 
     }
